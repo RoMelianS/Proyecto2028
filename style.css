@@ -720,3 +720,52 @@ font-size:2rem;
 
 
 }
+.glow-card{
+
+background:
+
+linear-gradient(
+135deg,
+#fff0f7,
+#ffffff
+);
+
+}
+
+
+.glow-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(200px,1fr));
+
+gap:20px;
+
+margin-top:25px;
+
+}
+
+
+.glow-grid div{
+
+background:white;
+
+padding:25px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:var(--shadow);
+
+}
+
+
+.glow-grid h3{
+
+color:#ec4899;
+
+margin:10px 0;
+
+}

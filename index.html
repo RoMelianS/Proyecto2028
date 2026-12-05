@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>👙 Proyecto Bikini 2028</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#ec4899">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+
+<div class="background"></div>
+
+
+<div class="container">
+
+
+<header>
+
+<h1>
+👙 Proyecto Bikini 2028
+</h1>
+
+<p>
+Mi transformación, mis hábitos y mi progreso 💗
+</p>
+
+</header>
+
+
+
+
+<section class="hero">
+
+
+<div>
+
+<h2>
+Hola Rocío 🌸
+</h2>
+
+<p id="today"></p>
+
+</div>
+
+
+
+<div class="summer-card">
+
+<h3>
+☀️ Verano 2028
+</h3>
+
+<p id="countdown">
+Calculando...
+</p>
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="dashboard">
+
+
+<div class="card">
+
+<h3>
+Peso actual
+</h3>
+
+<h1 id="currentWeight">
+90.7
+</h1>
+
+<p>kg</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Meta
+</h3>
+
+<h1>
+70
+</h1>
+
+<p>kg</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Falta
+</h3>
+
+<h1 id="remaining">
+20.7
+</h1>
+
+<p>kg</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+IMC
+</h3>
+
+<h1 id="imc">
+29
+</h1>
+
+<p>
+Indicador
+</p>
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="progress-section">
+
+
+<h2>
+Mi progreso
+</h2>
+
+
+<div class="progress-bar">
+
+<div id="progressFill"></div>
+
+</div>
+
+
+<p id="progressText">
+0%
+</p>
+
+
+</section>
+
+
+
+
+
+
+<section class="mission">
+
+
+<h2>
+Misiones del día ✨
+</h2>
+
+
+
+<div class="checklist">
+
+
+<label>
+<input type="checkbox" id="agua">
+💧 Tomar agua
+</label>
+
+
+<label>
+<input type="checkbox" id="proteina">
+🥩 Cumplir proteína
+</label>
+
+
+<label>
+<input type="checkbox" id="verduras">
+🥗 Comer verduras
+</label>
+
+
+<label>
+<input type="checkbox" id="pasos">
+👣 Llegar a mis pasos
+</label>
+
+
+<label>
+<input type="checkbox" id="sueno">
+😴 Dormir bien
+</label>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="tracking">
+
+
+<h2>
+⚖️ Registrar peso
+</h2>
+
+
+<div class="weight-box">
+
+
+<input 
+id="weightInput"
+type="number"
+step="0.1"
+placeholder="Ej: 89.5">
+
+
+<button onclick="saveWeight()">
+Guardar
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="stats">
+
+
+<div class="mini-card">
+
+<h3>
+💧 Agua
+</h3>
+
+<h1 id="waterValue">
+0
+</h1>
+
+<p>vasos</p>
+
+
+<button onclick="addWater()">
++
+</button>
+
+<button onclick="removeWater()">
+-
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="mini-card">
+
+<h3>
+👣 Pasos
+</h3>
+
+<h1 id="stepsValue">
+0
+</h1>
+
+
+<input id="stepsInput" placeholder="Pasos">
+
+
+<button onclick="saveSteps()">
+Guardar
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="mini-card">
+
+<h3>
+😴 Sueño
+</h3>
+
+<h1 id="sleepValue">
+0
+</h1>
+
+
+<p>horas</p>
+
+
+<input id="sleepInput" placeholder="Horas">
+
+
+<button onclick="saveSleep()">
+Guardar
+</button>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="card-chart">
+
+
+<h2>
+📈 Evolución peso
+</h2>
+
+
+<canvas id="weightChart"></canvas>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="card-chart">
+
+
+<h2>
+📏 Medidas corporales
+</h2>
+
+
+
+<div class="measure-grid">
+
+
+<input id="waistInput" placeholder="Cintura cm">
+
+
+<input id="hipInput" placeholder="Cadera cm">
+
+
+<input id="thighInput" placeholder="Muslo cm">
+
+
+<input id="armInput" placeholder="Brazo cm">
+
+
+</div>
+
+
+
+<button onclick="saveMeasures()">
+Guardar medidas
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="card-chart">
+
+
+<h2>
+🎁 Recompensas
+</h2>
+
+
+<div id="rewardsGrid" class="rewards-grid">
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="card-chart">
+
+
+<h2>
+📅 Calendario de constancia
+</h2>
+
+
+
+<div class="calendar-header">
+
+
+<button onclick="changeMonth(-1)">
+◀
+</button>
+
+
+<h3 id="monthTitle"></h3>
+
+
+<button onclick="changeMonth(1)">
+▶
+</button>
+
+
+</div>
+
+
+
+
+<div class="calendar-week">
+
+<span>L</span>
+<span>M</span>
+<span>M</span>
+<span>J</span>
+<span>V</span>
+<span>S</span>
+<span>D</span>
+
+
+</div>
+
+
+<div id="calendarGrid" class="calendar-grid"></div>
+
+
+
+<h3>
+🔥 Racha:
+<span id="currentStreak">
+0
+</span>
+días
+</h3>
+
+
+<p id="monthProgress"></p>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section class="card-chart">
+
+
+<h2>
+🔮 Proyección
+</h2>
+
+
+<h1 id="futureWeight">
+--
+</h1>
+
+
+<p id="futureDate"></p>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="card-chart">
+
+
+<h2>
+⚙️ Configuración
+</h2>
+
+
+
+<button onclick="toggleDark()">
+🌙 Modo oscuro
+</button>
+
+
+<button onclick="exportData()">
+💾 Exportar datos
+</button>
+
+
+
+<input type="file" id="importFile">
+
+
+<button onclick="importData()">
+📂 Importar
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="motivation">
+
+
+<h2>
+💗 Frase del día
+</h2>
+
+
+<p id="quote"></p>
+
+
+</section>
+
+
+
+
+
+
+
+<footer>
+
+Proyecto Bikini 2028 💗
+
+</footer>
+
+
+
+</div>
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+<script src="script.js"></script>
+
+
+
+<script>
+
+if("serviceWorker" in navigator){
+
+navigator.serviceWorker.register("sw.js");
+
+}
+
+</script>
+
+
+</body>
+
+</html>

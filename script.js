@@ -836,11 +836,11 @@ const rewards=[
 
 weight:88,
 
-icon:"🌸",
+icon:"🌱",
 
-title:"Primer avance",
+title:"Primer cambio",
 
-gift:"Producto de autocuidado"
+gift:"Algo pequeño para cuidarme"
 
 },
 
@@ -849,11 +849,11 @@ gift:"Producto de autocuidado"
 
 weight:85,
 
-icon:"👚",
+icon:"✨",
 
-title:"Nueva etapa",
+title:"Nueva versión",
 
-gift:"Ropa nueva"
+gift:"Un detalle para mi Glow Up"
 
 },
 
@@ -862,11 +862,11 @@ gift:"Ropa nueva"
 
 weight:80,
 
-icon:"💅",
+icon:"🌸",
 
 title:"Mitad del camino",
 
-gift:"Manicure o experiencia"
+gift:"Experiencia de autocuidado"
 
 },
 
@@ -879,7 +879,7 @@ icon:"👙",
 
 title:"Modo verano",
 
-gift:"Bikini soñado"
+gift:"Mi bikini soñado"
 
 },
 
@@ -890,19 +890,14 @@ weight:70,
 
 icon:"👑",
 
-title:"Meta lograda",
+title:"Glow Up desbloqueado",
 
-gift:"Gran celebración"
+gift:"Celebración especial"
 
 }
 
 
-
 ];
-
-
-
-
 
 function loadRewards(){
 
@@ -1704,21 +1699,22 @@ const quotes=[
 "Cada día cuenta 💗",
 
 
-"Constancia antes que perfección ✨",
+"✨ Estoy construyendo mi mejor versión",
 
 
 "Tu futuro yo te agradecerá esto 👙",
 
 
-"Pequeños hábitos crean grandes cambios",
+"💗 Pequeños hábitos crean grandes cambios",
+
+
+ "👑 Mi Glow Up comienza conmigo", 
 
 
 "Proyecto Bikini 2028 en construcción 🌸"
 
 
 ];
-
-
 
 $("quote").innerHTML=
 
@@ -1730,12 +1726,6 @@ Math.random()*quotes.length
 
 
 }
-
-
-
-
-
-
 
 
 

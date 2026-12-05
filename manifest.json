@@ -1,0 +1,11 @@
+{
+  "name": "Proyecto Bikini 2028",
+  "short_name": "Bikini 2028",
+  "description": "Seguimiento de peso, hábitos y progreso personal hacia verano 2028",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#fff7fb",
+  "theme_color": "#ec4899",
+  "orientation": "portrait",
+  "lang": "es"
+}
